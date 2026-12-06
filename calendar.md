@@ -8,6 +8,7 @@ Scheduled events for the next 14 days from 2026-12-06. Times are taken from the 
 - 2026-12-10 08:30 America/New_York (13:30 UTC) — Consumer Price Index, November 2026 — US — https://www.bls.gov/schedule/2026/12_sched_list.htm
 - 2026-12-10 08:30 America/New_York (13:30 UTC) — Real Earnings, November 2026 — US — https://www.bls.gov/schedule/2026/12_sched_list.htm
 - 2026-12-10 (time not stated) — TCMB Monetary Policy Committee rate decision. The TCMB calendar gives the date and no clock — USD/TRY, BIST — https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/PPK/2026
+- 2026-12-11 after 16:00 America/New_York (after 21:00 UTC) — Nasdaq announces the full Nasdaq-100 annual reconstitution, including any other additions and removals — QQQ, ANT — https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html
 - 2026-12-15 08:30 America/New_York (13:30 UTC) — Producer Price Index, November 2026 — US — https://www.bls.gov/schedule/2026/12_sched_list.htm
 - 2026-12-16 10:00 America/New_York (15:00 UTC) — Employer Costs for Employee Compensation, September 2026 — US — https://www.bls.gov/schedule/2026/12_sched_list.htm
 - 2026-12-17 08:30 America/New_York (13:30 UTC) — U.S. Import and Export Price Indexes, November 2026 — US — https://www.bls.gov/schedule/2026/12_sched_list.htm
