@@ -1,8 +1,7 @@
 # Calendar
 
-Scheduled events for the next 14 days from 2026-12-06. Times are taken from the source. Eastern Time in December is UTC−5. Turkey is UTC+3.
+Scheduled events for the next 14 days from 2026-12-07. Times are taken from the source. Eastern Time in December is UTC−5. Turkey is UTC+3.
 
-- 2026-12-06 21:00 America/New_York (2026-12-07 02:00 UTC) — Nasdaq Stock Market starts 23-hour, five-day equity trading; the night session opens at 9:00 p.m. ET — QQQ, SPY, NVDA, NAUT, ANT — https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading
 - 2026-12-08 08:30 America/New_York (13:30 UTC) — Productivity and Costs, revised, third quarter 2026 — US — https://www.bls.gov/schedule/2026/12_sched_list.htm
 - 2026-12-09 (time not stated) — FOMC rate decision and Summary of Economic Projections. The meeting is 8–9 December. The 2026 calendar lists the dates and does not print a clock — SPY, QQQ, NVDA — https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 - 2026-12-09 (time not stated) — Turkcell cash-dividend ex-date (hak kullanım). Bigpara, citing the company calendar, says gross 4.00 lira and net 3.40 lira per share — TCELL — https://bigpara.hurriyet.com.tr/borsa-haberleri/galeri-turkcell-tcell-temettu-odemesi-aralik-2026-turkcell-temettu-odemesi-ne-zaman-yapilacak_ID102299138/
